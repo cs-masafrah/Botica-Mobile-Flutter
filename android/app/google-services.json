@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "977041532324",
+    "project_id": "bigistotest",
+    "storage_bucket": "bigistotest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977041532324:android:2ce24462b937227464cd31",
+        "android_client_info": {
+          "package_name": "com.webkul.bagisto.asafrah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBlFpX14WjQLyxFmNeEVpP8TSbJVlszb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
